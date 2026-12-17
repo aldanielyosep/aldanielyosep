@@ -4,25 +4,27 @@
 Hi 👋 I'm Daniel Yosep
 </h1>
 
-**Hands-on Engineering Manager • Backend Engineer • Software Architect**
+**Forward Deployed Engineer • Fullstack, Cloud & Data**
 
-I enjoy building scalable backend systems, improving engineering practices, and still love writing production code.
+I take systems from user needs to production across product, code, cloud infrastructure, and data, with 11+ years of experience and a background in engineering management.
 
-Currently working across Ruby on Rails, PostgreSQL, Docker, Kafka and modern engineering workflows.
+Currently at **DANA** as FDE Fullstack Software Engineer Expert, building and running the CRM ticketing platform used by customer service teams.
+
+🌐 More about my work: **[aldanielyosep.dev](https://aldanielyosep.dev)**
 
 ---
 
 ## 💡 What I Do
 
-🏗 Design scalable backend architectures
+🎯 Turn user needs into product backlog and priorities
 
-💎 Build production-ready Ruby on Rails applications
+🏗 Build microservices, APIs and web consoles end to end
 
-🚀 Lead engineering teams while staying hands-on
+☁️ Run Google Cloud platforms with Terraform and GitOps
 
-⚡ Improve developer experience & CI/CD
+📊 Build reporting pipelines from transactional data to dashboards
 
-📈 Optimize Query performance
+📈 Load-test production systems and fix the bottlenecks
 
 🔍 Review code and mentor engineers
 
@@ -30,19 +32,23 @@ Currently working across Ruby on Rails, PostgreSQL, Docker, Kafka and modern eng
 
 ## ❤️ Primary Stack
 ### Backend
-<img src="https://skillicons.dev/icons?i=rails,ruby,dotnet" />
-
-### Platform
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,heroku,jenkins,githubactions,grafana,prometheus" />
-
-### Database
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+<img src="https://skillicons.dev/icons?i=java,spring,kafka" alt="Java, Spring Boot, Kafka" />
 
 ### Frontend
-<img src="https://skillicons.dev/icons?i=vue,nuxtjs" />
+<img src="https://skillicons.dev/icons?i=react,ts" alt="React, TypeScript" />
+
+### Cloud & Platform
+<img src="https://skillicons.dev/icons?i=gcp,kubernetes,terraform,docker,githubactions" alt="Google Cloud, Kubernetes, Terraform, Docker, GitHub Actions" />
+
+Argo CD • k6
+
+### Database & Data
+<img src="https://skillicons.dev/icons?i=postgres,redis" alt="PostgreSQL, Redis" />
+
+AlloyDB • BigQuery • Datastream • Metabase
 
 ## Also experienced with
-<img src="https://skillicons.dev/icons?i=java,laravel" />
+<img src="https://skillicons.dev/icons?i=rails,ruby,dotnet,nodejs,laravel,vue,nuxtjs,mysql,jenkins,heroku,grafana,prometheus" alt="Ruby on Rails, Ruby, .NET, Node.js, Laravel, Vue.js, Nuxt, MySQL, Jenkins, Heroku, Grafana, Prometheus" />
 
 ---
 
